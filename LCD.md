@@ -27,7 +27,7 @@ can locate a cell of a character on the screen. In this table, the
 upper byte of each 16-bit word indicates the index into the `lcdm`
 (LCD Memory) or `lcdbm` (LCD Blink Memory).
 
-```
+```C
 // A,      B,      C,      D,      E,      F,      G,     dp         digit
 const int map[10][8]={
   {0x0b04, 0x0b40, 0x0b20, 0x0b01, 0x0a10, 0x0a20, 0x0b02, 0x0b10}, //0
@@ -45,7 +45,7 @@ const int map[10][8]={
 
 We also need a font, to convert from a digit to something displayable.
 
-```
+```C
 enum mappos {A=1, B=2, C=4, D=8, E=0x10, F=0x20, G=0x40, DP=0x80};
 const int numfont[]={
   A|B|C|D|E|F,   //0
