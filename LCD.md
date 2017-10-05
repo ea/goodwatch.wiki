@@ -5,6 +5,15 @@ will explain its pinout from a software perspective, but you ought to
 be able to work backward from the datasheet to get the hardware
 arrangement.
 
+## Available Cells
+
+The CC430 has fewer LCD segment pins than the original, so we had
+to be a bit tricky about layout.  In the process, we lost the cells
+used to indicate the day of the week, but most other cells work
+fine.  Everything here ought to work.
+
+[[photos/goodwatch10/lcd.jpg]]
+
 ## Digit Map
 
 Each digit looks like the following, with exceptions for special
@@ -43,7 +52,7 @@ const int map[10][8]={
 
 ## Font
 
-We also need a font, to convert from a digit to something displayable.
+We also need a font, to convert from a digit to something displayable.  There are presently two fonts, one for numbers and a second for letters, in the `lcdtext.c` module.
 
 ```C
 enum mappos {A=1, B=2, C=4, D=8, E=0x10, F=0x20, G=0x40, DP=0x80};
