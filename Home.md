@@ -16,6 +16,6 @@ Documentation](https://goodwatch.org/doxygen/) of our source code, the
 repository](https://github.com/travisgoodspeed/goodwatch), or the
 [issue tracker](https://github.com/travisgoodspeed/goodwatch/issues).
 
-[[photos/goodwatch10/disassembler.jpg]]
+[[photos/gfskbeacon.jpg]]
 
 
