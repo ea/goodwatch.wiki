@@ -1,13 +1,10 @@
 The GoodWatch10 is our first design revision, built to test the keypad
-and LCD but without a functional radio.  It's now stable enough to
-wear daily, featuring a hex editor and disassembler in addition to the
+and LCD but without a functional radio.  It is stable enough to wear
+daily, featuring a hex editor and disassembler in addition to the
 usual features.
 
 
-
-
-## Assembled
-
+## Assembly
 
 [[photos/goodwatch10/assembled.jpg]]
 
