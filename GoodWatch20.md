@@ -14,7 +14,7 @@ currently experimenting with using the watchband as a random wire
 antenna by running a wire-wrap wire around the PCB and out through the
 watch case.
 
-See the ((BootStrapLoader)) page for flashing and testing
+See the [[BootStrapLoader]] page for flashing and testing
 instructions.
 
 ## Schematic
