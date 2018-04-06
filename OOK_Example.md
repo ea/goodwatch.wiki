@@ -1,3 +1,5 @@
+# Cloning an OOK Remote Relay with the CC430 GoodWatch
+
 
 Howdy y'all,
 
@@ -298,6 +300,22 @@ int ook_keypress(char ch){
 }
 ```
 
+It's also nice to provide some user interaction, so we write the word
+"TRANSMIT" to the LCD if the radio is not in the idle state.
+
+```C
+//! Draw the OOK screen.
+void ook_draw(){
+  int state=radio_getstate();
+
+  if(state==1){
+    lcd_string("     OOK");
+  }else{
+    lcd_string("TRANSMIT");
+  }
+}
+```
+
 One last consideration is the CPU clock frequency.  For power
 management reasons, the watch runs with a main system clock of 32kHz,
 which is just barely fast enough to update the LCD with the time.  Our
@@ -306,7 +324,8 @@ a faster clock in order to send the packets quickly.
 
 We do this by calling `ucs_fast()` to enter fast mode on entry and
 `ucs_slow()` to drop the frequency on exit.  Similarly, we turn the
-radio on and off.
+radio on and off and bail out to the next application if this watch
+has no radio.
 
 ```C
 //! Enter the OOK transmitter application.
@@ -338,4 +357,22 @@ int ook_exit(){
   return 0;
 }
 ```
+
+## Conclusion
+
+That's all that's needed for a quick little OOK remote control
+emulator!  I can now switch relays in my apartment from my watch
+without leaving the couch, and that's not bad for a day's worth of
+tinkering.
+
+2-FSK and 4-FSK radio protocols can also be implemented with a little
+bit of work.  I hope to add tools for working with DMR, P25, and DStar
+in the near future, but pull requests are welcome if you'd care to
+implement it first.  (Be sure to have `FREND0` use item 1 of the power
+table when transmitting, as the first element of that table is zeroed
+in the GoodWatch.)
+
+It would also be handy to receive OOK packets, so that we can clone
+remotes without recompiling firmware or reflashing the watch.  See
+Michael Ossmann's old IMME code for examples of doing this on-device.
 
