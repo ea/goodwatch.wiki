@@ -61,7 +61,7 @@ modulation and then setting the Signal View to "Demodulated."  When
 you have a clean recording, you ought to see bursts for every packet,
 and zooming in on one should show you clear square waves.
 
-*FIXMESYMBOLTIMINGGOESHERE*
+[[images/ook/bitlength.png]]
 
 As you can see, the symbols of this transmission last 341µs.  Four of
 these symbols form one bit of the message, but it's far easier to
