@@ -365,6 +365,8 @@ emulator!  I can now switch relays in my apartment from my watch
 without leaving the couch, and that's not bad for a day's worth of
 tinkering.
 
+[[images/ook/watchandrelay.jpg]]
+
 2-FSK and 4-FSK radio protocols can also be implemented with a little
 bit of work.  I hope to add tools for working with DMR, P25, and DStar
 in the near future, but pull requests are welcome if you'd care to
