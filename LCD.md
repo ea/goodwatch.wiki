@@ -78,3 +78,23 @@ const int numfont[]={
 };
 ```
 
+## Software Support
+
+Except for the Clock, each application has its `->draw()` handler
+called every 250ms by the `WDT_VECTOR` handler in `main.c`.  This
+handler takes an `int` as its parameter, which is 0 during times
+called (by the watchdog handler) and non-zero if the return value of
+the `->keypress()` handler is non-zero, in which case an extra LCD
+frame will be drawn after the keypress for a better user experience.
+
+To take a specific example in the RPN Calculator applet,
+`rpn_keypress()` returns 1 after each keypress.  So when `rpn_draw(0)`
+is called every 250ms, it doesn't draw anything, because it knows that
+the stack has not changed.  After a keypress, `rpn_draw(1)` is called
+and the watch can quickly redraw the new frame without waiting for the
+next 250ms callback.
+
+See `lcdtext.h` for high-level LCD functions, and `lcd.h` for the
+low-level ones.  While they work in the `->keypress()` handler, it is
+better to call them from the `->draw()` handler to take advantage of
+double buffering.
