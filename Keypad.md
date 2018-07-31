@@ -37,4 +37,3 @@ pins are connected to know which button is being pressed.  If this is
 different from the previous character, it is passed through
 `app_keypress()` to the keypress handler for the current applet, so
 that the user can react.
-
