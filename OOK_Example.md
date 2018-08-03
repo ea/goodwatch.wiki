@@ -95,7 +95,7 @@ enumerate all addresses or sniff for a transmission.)
 ## Transmitting One Packet
 
 So now we know the protocol: Each button sends a steady stream of one
-of four packets, with a symbol period of 241µs.
+of four packets, with a symbol period of 341µs.
 
 At this stage it's tempting to dive directly into writing watch
 firmware, but it's far better to move slowly, rigging up a single
@@ -378,3 +378,28 @@ It would also be handy to receive OOK packets, so that we can clone
 remotes without recompiling firmware or reflashing the watch.  See
 Michael Ossmann's old IMME code for examples of doing this on-device.
 
+## Postscript
+
+After writing this article, I used preprocessor declarations in
+`config.h` to make the settings rapidly reconfigurable.  Simply
+calculate `MDMCFG4` and `MDMCFG3` to match your bitrate, then define
+the buttons as appropriate.  Many receivers use clock recovery on the
+data signal and allow for wildly varying bit periods, allowing you to
+combine signals that use different bitrates.
+
+```C
+//Settings for my Magicfly doorbell, 200us/bit OOK
+#define OOKMDMCFG4 0xF7
+#define OOKMDMCFG3 0x93
+#define OOKBUTTONA "\x00\xe8\xe8\x88\x88\xee\x88\x8e\x88\xee\x8e\x88\xee\x80\x00\x00"
+
+/*
+//Settings for a DC relay, 341us/bit OOK
+#define OOKMDMCFG4 0x86
+#define OOKMDMCFG3 0xd9
+#define OOKBUTTONA "\x00\x00\xe8\xe8\xee\x88\xe8\x8e\xe8\x88\xee\xe8\x88\x8e\x80\x00"
+#define OOKBUTTONB "\x00\x00\xe8\xe8\xee\x88\xe8\x8e\xe8\x88\xee\xe8\x88\xe8\x80\x00"
+#define OOKBUTTONC "\x00\x00\xe8\xe8\xee\x88\xe8\x8e\xe8\x88\xee\xe8\x8e\x88\x80\x00"
+#define OOKBUTTOND "\x00\x00\xe8\xe8\xee\x88\xe8\x8e\xe8\x88\xee\xe8\xe8\x88\x80\x00"
+*/
+```
