@@ -403,3 +403,5 @@ combine signals that use different bitrates.
 #define OOKBUTTOND "\x00\x00\xe8\xe8\xee\x88\xe8\x8e\xe8\x88\xee\xe8\xe8\x88\x80\x00"
 */
 ```
+
+For an example of raw packet recordings and the resulting GoodWatch configuration, see  [this repository](https://github.com/travisgoodspeed/ecoworthyremote).
