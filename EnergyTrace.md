@@ -5,7 +5,10 @@ Howdy y'all,
 This quick little article explains how we perform power profiling,
 with greatest concern for the average power consumption case.  The
 hardware used will be a recent (MSP430F5528-based) TI FET wired to a
-GoodWatch.
+GoodWatch, and the software is
+[energytrace-util](https://github.com/carrotIndustries/energytrace-util)
+from the [Pluto Watch](https://github.com/carrotIndustries/pluto)
+project.
 
 --Travis KK4VCZ
 
@@ -21,6 +24,9 @@ is unused, and only the eZ-FET portion is active.
 Remove the 0.1" jumpers to disconnect the old target board, then run
 four jumper wires to a GoodWatch.  In addition to `VCC` and `GND`, run
 `SBWTCK` to `TX` and `SBWTDIO` to `!RST`.
+
+[[images/energytrace/hardware.jpg]]
+
 
 ## Recording a Trace
 
