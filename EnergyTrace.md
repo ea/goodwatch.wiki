@@ -186,3 +186,10 @@ nuc16% et 600 | ./batterylife.py
 nuc16% 
 ```
 
+
+# Some Quick Notes
+
+As of 29 August 2018, the Clock applet idles at roughly 7µA, the radio
+idles at 1.5mA, and the radio trapped in a Morse transmission pulls
+16mA.
+
