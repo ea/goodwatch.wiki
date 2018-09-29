@@ -2,12 +2,11 @@ Welcome to the GoodWatch wiki!
 
 The GoodWatch is a wristwatch for reverse engineers and amateur radio
 operators that includes an RPN calculator, a hex editor, a
-disassembler, and a 70cm ham radio transceiver.  It functions as a
+disassembler, and a 70cm and 33cm ham radio transceiver.  It functions as a
 drop-in replacement for the [[Casio3208]] calculator watch module.
 
-The current model of the watch is the [[GoodWatch21]], but our
-firmware will also run on the older [[GoodWatch10]] boards by
-gracefully degrading the radio features.
+The current model of the watch is the [[GoodWatch30]], but our
+firmware will still runs on all older models.
 
 Follow the links on the right to pages documented pieces of the watch
 design and hardware.  You might also be interested in [Doxygen
