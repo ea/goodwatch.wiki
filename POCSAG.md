@@ -302,6 +302,8 @@ CC430 Family Guide.  In implementing the long frame, it is best to
 trigger a callback for each 32-bit codeword, dropping the reception
 when the expected FCS of the next batch is missed.
 
+*FINISHME*
+
 ## Decode POCSAG Frames in C Firmware
 
 So now that we can receive frames, chop them apart, and read their
@@ -489,9 +491,29 @@ message after each word in which the recipient RIC matches.
 
 ## Power Budget
 
+But now that we are receiving messages, we stumble into a pretty big
+problem.  The radio draw 16mA when actively receiving, nearly five
+thousand times the idle current draw of the watch!
 
+If we don't want our receiver to die in mere hours, we need some sort
+of trick, and thankfully--thank goodness!--POCSAG provides one in the
+form of a 480ms preamble.  The idea is that the transmitter will waste
+nearly half a second sending nothing but alternating ones and zeroes,
+so that the receivers can wake slightly more than once a second to
+look for it.  At the very least, we can drop from RX mode (16mA) to
+IDLE mode (1mA), and perhaps we can turn the radio off entirely (3µA)
+if it can turn on quickly enough.
+
+*FINISHME*
 
 ## Checksums and Error Correction
+
+POCSAG happily allows for receivers that don't bother with error
+correction, but if we know that the packet is ours and we also know
+that it's damaged, we ought to attempt to recover it.
+
+*FINISHME*
+
 
 
 
