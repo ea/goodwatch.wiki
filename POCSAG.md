@@ -501,10 +501,34 @@ form of a 480ms preamble.  The idea is that the transmitter will waste
 nearly half a second sending nothing but alternating ones and zeroes,
 so that the receivers can wake slightly more than once a second to
 look for it.  At the very least, we can drop from RX mode (16mA) to
-IDLE mode (1mA), and perhaps we can turn the radio off entirely (3µA)
-if it can turn on quickly enough.
+IDLE mode (1mA), averaging 4mA of consumption and giving us 24 hours
+of battery life.
 
-*FINISHME*
+To detect the preamble, simply drop the packet length to be very short
+and set the SYNC fields to AA.  This way, the radio will trigger on
+the preamble long before the real start of the packet, and you can
+know to stay awake and in RX mode until the packet arrives.
+
+```C
+/* Settings to match on the preamble, for waking up.
+ */
+static const uint8_t pocsag_settings_preamble[]={
+  PKTLEN,  3,        // PKTLEN    Packet length.
+  
+  SYNC1, 0xAA,       // Triggers an early match if the preamble is heard.
+  SYNC0, 0xAA,
+  ADDR,  0xAA,
+  
+  0, 0
+};
+```
+
+Another power management trick is to exit the pager application when
+out of range.  By default the GoodWatch returns to the clock
+application if `app_cleartimer()` isn't called for three minutes, so
+by calling it from our packet handler function, we can have the pager
+application exit when out of range for a few minutes.
+
 
 ## Checksums and Error Correction
 
