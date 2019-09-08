@@ -15,7 +15,7 @@ of the watch switching between them.  Sometimes the Mode button will
 also have a secondary function, in which case you'll press it twice to
 move to the next mode.
 
-Except for the base applets (Clock and Timer), the remaining applets
+Except for the base applets (Clock and Stopwatch), the remaining applets
 are chosen from a submenu.  Use `+` and `-` to choose the one you
 would like from the subment, then press Mode again to enter the
 applet.
@@ -36,6 +36,9 @@ show the Git hash of the firmware revision, `5` to show the date of
 manufacture. `6` will toggle a blinking CPU load indicator, which
 ought to be invisible except when the watch is really busy.
 
+To tell the time in the dark, hold `+` for the watch to beep the time
+in Morse code.
+
 ## Alarm
 
 The GoodWatch supports a simple alarm, which is chosen by pressing the
@@ -49,6 +52,9 @@ The Stopwatch applet allows you to time things in quarters of a
 second.  Press `+` to start or stop the timer, and `0` to reset it.
 Unlike other apps, it will not timeout and return to the clock after
 three minutes.
+
+To temporarily show the time while in the stopwatch mode, press and
+hold the `/` key.
 
 ## RPN Calculator
 
@@ -141,8 +147,10 @@ to exit raw mode.
 ## OOK
 
 The [[OOK_Example]] applet transmits on-off keyed packets for
-emulating cheap remote controls.  See its wiki page for a complete
-description of how it was written.
+emulating cheap remote controls, such as those that control motors and
+doorbells on the 433MHz band.  See its wiki page for a complete
+description of how it was written, as well as how to edit `config.h`
+to define your individual OOK devices.
 
 [[images/ook/watchandrelay.jpg]]
 
@@ -151,3 +159,10 @@ description of how it was written.
 The Beacon applet transmits your callsign over 2FSK.  We need to get
 around to rewriting it.
 
+
+## POCSAG
+
+There is a work in progress [[POCSAG]] receiver applet, for use with
+the [Dapnet](https://hampager.de/) pager network.
+
+[[photos/pocsag.jpg]]
