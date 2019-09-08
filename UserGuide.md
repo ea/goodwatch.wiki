@@ -99,7 +99,7 @@ the 7-segment display can handle.  AM and PM show the two bits of the
 The watch supports a number of radio applications.  Please keep in
 mind that the filters of your watch will determine its band, as 433MHz
 in the GoodWatch20 series or either 500MHz or 915MHz in the
-GoodWatch30.
+[[GoodWatch30]].
 
 ## Tuner
 
@@ -129,7 +129,7 @@ frequency into the VFO by pressing the `=` key.
 
 ## Morse
 
-The Morse applet can be used to transmit Morse code by a carrier wave
+The [[MorseApplet]] can be used to transmit Morse code by a carrier wave
 on the currently selected frequency.  These can be received on a
 Single Sideband (SSB) receiver, such as the Yaesu FT-817 or Kenwood
 TH-D74.
