@@ -1,5 +1,5 @@
 The CC430F6137 contains a serial bootloader, documented in
-[SLAU319N](http://www.ti.com/lit/ug/slau319n/slau319n.pdf).
+[SLAU319](http://www.ti.com/lit/pdf/slau319).
 Our BSL client is a Python script which drives the bootloader
 through an FTDI chip or other low-voltage serial port.
 
