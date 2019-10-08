@@ -1,11 +1,13 @@
 
 Let's go through a step by step soldering and assembly of the Goodwatch30 board. 
 
-##### Table of Contents  
 
 [Hot Air Soldering](#hot-air-soldering)
+
 [Case Disassembly](#case-disassembly)
+
 [Case Assembly](#case_assembly)
+
 [Antenna Options](#antenna-options)
 
 
