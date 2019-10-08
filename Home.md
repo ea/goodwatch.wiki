@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Welcome to the GoodWatch wiki!
 
 The GoodWatch is a wristwatch for reverse engineers and amateur radio
