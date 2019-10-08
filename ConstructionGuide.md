@@ -1,4 +1,3 @@
-# Construction Guide
 
 Let's go through a step by step soldering and assembly of the Goodwatch30 board. 
 
@@ -72,6 +71,8 @@ Now you can easily lift the original board out. Make sure that the two ribbon co
 
 ![9_ribbon_connectors.png](photos/construction/9_ribbon_connectors.png)
 
+## Case Assembly
+
 Now the new board can fit in the case snuggly. Notice that I use a wire-wrap wire as an antenna here. If you are using a metal band watch, this wire can be short as you'll be connecting it to the watch band itself. For plastic watches, a quarter-lambda length of wire is optimal (about 16cm for 440Mhz). You will want to solder it to pad A1 as flush with the board as possible.
 ![a_antenna.png](photos/construction/a_antenna.png)
 
@@ -133,6 +134,11 @@ Now check that all the keyboard buttons work and that the watch functions proper
 For plastic watches, you can keep the antenna wire loose or loop it inside watch band holes. Looping it is  obviously not ideal, but is good enough and, if your wire is black, it's even less noticeable. If you are making a watch with a metal band, strip a decent length of the wire and thread it inside the watch band hinge to make electrical connection. The one in the following picture has survived for almost a year now. 
 
 ![p_metal_case.png](photos/construction/p_metal_case.png)
+
+Movement of the hinge and backplate pressure will, over time, strip the insulation which will short the antenna to ground. To keep the strain off the antenna wire completely, you can use a Dremel to cut a small slit into the backplate. 
+
+![p_metal_case.png](photos/construction/q_dremel_slit.png)
+
 
 Enjoy!
 
