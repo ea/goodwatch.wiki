@@ -1,6 +1,14 @@
 
 Let's go through a step by step soldering and assembly of the Goodwatch30 board. 
 
+##### Table of Contents  
+
+[Hot Air Soldering](#hot-air-soldering)
+[Case Disassembly](#case-disassembly)
+[Case Assembly](#case_assembly)
+[Antenna Options](#antenna-options)
+
+
 ## Hot Air Soldering
 
 Hot air rework station is probably necessary for balun only. All other components can be easily soldered with a fine tipped soldering iron, thin solder wire or solder paste and lots of flux. That being said, I find it easier to do the whole thing with hot air station and then do touch up with a soldering iron. Also, I don't have a solder paste stencil, so I'll be applying it by hand.
@@ -130,6 +138,7 @@ Now check that all the keyboard buttons work and that the watch functions proper
 
 ![o_all_good.png](photos/construction/o_all_good.png)
 
+## Antenna Options
 
 For plastic watches, you can keep the antenna wire loose or loop it inside watch band holes. Looping it is  obviously not ideal, but is good enough and, if your wire is black, it's even less noticeable. 
 
