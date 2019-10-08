@@ -131,7 +131,12 @@ Now check that all the keyboard buttons work and that the watch functions proper
 ![o_all_good.png](photos/construction/o_all_good.png)
 
 
-For plastic watches, you can keep the antenna wire loose or loop it inside watch band holes. Looping it is  obviously not ideal, but is good enough and, if your wire is black, it's even less noticeable. If you are making a watch with a metal band, strip a decent length of the wire and thread it inside the watch band hinge to make electrical connection. The one in the following picture has survived for almost a year now. 
+For plastic watches, you can keep the antenna wire loose or loop it inside watch band holes. Looping it is  obviously not ideal, but is good enough and, if your wire is black, it's even less noticeable. 
+
+![r_threaded.png](photos/construction/r_threaded.png)
+
+
+If you are making a watch with a metal band, strip a decent length of the wire and thread it inside the watch band hinge to make electrical connection. The one in the following picture has survived for almost a year now. 
 
 ![p_metal_case.png](photos/construction/p_metal_case.png)
 
