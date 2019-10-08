@@ -31,7 +31,16 @@ This also easily happens with hand soldering but is easily fixed with solder wic
 ![4_mcu_blobs_cleanded.png](photos/soldering/4_mcu_blobs_cleanded.png)
 This is the reason we do the MCU first. It's much easier to fix these bridges when other components aren't in the way. 
 
-Now, repeat the same process with the radio subsystem. Choose the appropriate filter and balun that you want and pay attention to component orientation. If you are doing these by hand, I suggest doing the bigger components first. 
+Now, repeat the same process with the radio subsystem.  Hardware Bill Of Materials for Goodwatch30 has three options for filter U2. Choose one that is appropriate for your use case  and pay attention to component orientation.
+
+```
+U2      0500LP15A500            712-1117-1-ND       0805     1     500MHz Low Pass Filter (70cm usage)
+U2      0868LP15A020E           712-1585-1-ND       0805     1     868MHz Low Pass Filter (EU unlicensed usage)
+U2      0915LP15B02             712-1122-1-ND       0805     1     915MHz Low Pass Filter (33cm usage)
+```
+
+
+ If you are doing these by hand, I suggest doing the bigger components first. 
 ![5_radio_subsystem.png](photos/soldering/5_radio_subsystem.png)
 
 Pay no attention to leftover dots of solder and flux residue, we'll clean that up with alcohol after the whole board is done. 
