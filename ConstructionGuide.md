@@ -36,7 +36,7 @@ Bottom part of the board has only 4 required components, all easily done either 
 And that's it. Give the whole board a wash in isopropyl alcohol , inspect it for solder bridges and we are done!
 ![8_done_and_clean.png](photos/soldering/8_done_and_clean.png)
 
-Now, consult the bootstrap loader page on how to build and flash the firmware. After that, we can continue on assembling the watch case. 
+Now, consult the [[BootStrapLoader]] page on how to build and flash the firmware. After that, we can continue on assembling the watch case. 
 
 ## Case Disassembly
 
@@ -143,22 +143,3 @@ Movement of the hinge and backplate pressure will, over time, strip the insulati
 Enjoy!
 
 
-
-
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-0_screws_out.png
